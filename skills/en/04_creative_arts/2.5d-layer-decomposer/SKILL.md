@@ -70,6 +70,8 @@ Generates structured layer decomposition plans and occlusion inpainting guidelin
 python inference/scripts/inference_psd.py --srcp my_character.png --save_to_psd
 ```
 
+- **VRAM requirement (local install)**: ~12–16GB VRAM at 1280px; 8GB cards can only use the NF4-quantized pipeline.
+
 ---
 
 ### 3. User Notes

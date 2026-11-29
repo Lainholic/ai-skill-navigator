@@ -2,7 +2,7 @@
 name: pixelfx
 description: 244종의 절차적 픽셀 아트 이펙트 및 타격 연출(선딜, 피격 정지, 쉐이크) 코드를 생성하고 게임 엔진용 스프라이트 시트로 내보냅니다.
 license: MIT
-compatibility: Node 18+, Canvas/WebGL (Phaser, PixiJS, Three.js), Game Engines (Godot, Unity, GameMaker)
+compatibility: Node 22+, Canvas/WebGL (Phaser, PixiJS, Three.js), Game Engines (Godot, Unity, GameMaker)
 ---
 
 # 픽셀 아트 VFX & 타격감 생성기 — Procedural Pixel FX & Action Choreographer

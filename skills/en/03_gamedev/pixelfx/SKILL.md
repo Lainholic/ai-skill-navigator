@@ -2,7 +2,7 @@
 name: pixelfx
 description: Procedural pixel art VFX and combat action choreography (244 ready-made effects, hit freeze, camera shake, and sprite sheet export for Unity, Godot, and Web).
 license: MIT
-compatibility: Node 18+, Canvas/WebGL (Phaser, PixiJS, Three.js), Game Engines (Godot, Unity, GameMaker)
+compatibility: Node 22+, Canvas/WebGL (Phaser, PixiJS, Three.js), Game Engines (Godot, Unity, GameMaker)
 ---
 
 # Procedural Pixel FX & Action Choreographer — 244 Code-Driven Pixel VFX & Hit Choreography

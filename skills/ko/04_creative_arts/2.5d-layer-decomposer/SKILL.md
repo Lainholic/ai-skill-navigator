@@ -70,6 +70,8 @@ compatibility: Universal AI Agent, ComfyUI, Photoshop PSD, Live2D Cubism, Spine,
 python inference/scripts/inference_psd.py --srcp my_character.png --save_to_psd
 ```
 
+- **VRAM 요구량(직접 설치)**: 1280px 기준 약 12~16GB VRAM이 필요합니다. 8GB 그래픽카드는 NF4 양자화 파이프라인으로만 가능합니다.
+
 ---
 
 ### 3. 안내

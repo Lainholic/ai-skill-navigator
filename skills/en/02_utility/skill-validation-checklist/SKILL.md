@@ -1,6 +1,6 @@
 ---
 name: skill-validation-checklist
-description: Audits prompts across four operational criteria, assigns an A–F grade, and provides an immediate revision.
+description: Audits prompts across five operational criteria, assigns an A–F grade, and provides an immediate revision.
 ---
 # Prompt Quality Audit Checklist — Five-Pillar Validation and Remediation Engine
 
@@ -12,7 +12,7 @@ Evaluates prompts and SKILL.md instructions across role definition, few-shot exa
 - **Draft First**: Delivers a ready-to-use output draft immediately without introductory fluff.
 - **Context Preservation**: Retains core meaning while eliminating clutter.
 - **Time Efficient**: Eliminates manual formatting to save you time.
-- **Scoring Rigor**: Evaluates Role Definition, Few-Shot Examples, Ambiguity, and Output Constraints with zero grade inflation.
+- **Scoring Rigor**: Evaluates Role Definition, Few-Shot Examples, Ambiguity, Output Constraints, and Unchecked Scope with zero grade inflation.
 
 ---
 

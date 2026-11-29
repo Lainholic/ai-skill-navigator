@@ -41,6 +41,7 @@ Transforms a one-line video summary into five click-worthy title candidates, an 
 
 ### 3. User Notes
 - The output is a working draft designed for quick review and adaptation.
+- YouTube tags are capped at 500 characters in total, and YouTube itself says tags have minimal impact on search ranking — keep tags short and focused.
 
 ---
 

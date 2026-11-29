@@ -1,6 +1,6 @@
 ---
 name: skill-validation-checklist
-description: 프롬프트의 결함을 4대 기준으로 진단하고 수정본을 즉시 제시합니다.
+description: 프롬프트의 결함을 5대 기준으로 진단하고 수정본을 즉시 제시합니다.
 ---
 # 프롬프트 검수 체크리스트 — 프롬프트 결함 진단 및 개선안 생성
 

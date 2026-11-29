@@ -12,7 +12,7 @@ Converts blog posts, technical articles, and planning documents into sequential 
 - **Draft First**: Delivers a ready-to-use output draft immediately without introductory fluff.
 - **Context Preservation**: Retains core meaning while eliminating clutter.
 - **Time Efficient**: Eliminates manual formatting to save you time.
-- **Pacing Control**: Restricts each thread segment under 280 characters with clear sequential counters.
+- **Pacing Control**: Follows each platform's character limit — X free 280, X Premium 25,000, Threads 500 — with clear sequential counters.
 
 ---
 

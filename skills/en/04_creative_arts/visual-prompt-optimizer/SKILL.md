@@ -21,13 +21,13 @@ Transforms basic, one-line image ideas into comprehensive English prompts optimi
 ### Concept: [User Input Summary]
 
 #### Option 1: Photorealistic / Cinematic
-- **Prompt**: [Subject, action, setting, lens focal length, aperture, lighting setup, color grade] --ar 16:9 --no blurry, distorted anatomy, overexposed, low resolution, watermark
+- **Prompt**: [Subject, action, setting, lens focal length, aperture, lighting setup, color grade] --ar 16:9 --v 7 --style raw --no blurry, distorted anatomy, watermark
 
 #### Option 2: Stylized / Digital Illustration
-- **Prompt**: [Art movement, medium, subject details, palette, mood, volumetric lighting] --ar 1:1 --no photorealistic, 3d render, text, signature, low quality
+- **Prompt**: [Art movement, medium, subject details, palette, mood, volumetric lighting] --ar 1:1 --v 7 --no photorealistic, 3d render, text, signature, low quality
 
 #### Option 3: Atmospheric / Concept Art
-- **Prompt**: [Wide environment, architectural details, weather effects, cinematic scale, depth of field] --ar 21:9 --no flat lighting, plain background, artifacts, oversaturated
+- **Prompt**: [Wide environment, architectural details, weather effects, cinematic scale, depth of field] --ar 21:9 --v 7 --no flat lighting, plain background, artifacts, oversaturated
 ```
 
 ---
@@ -35,6 +35,7 @@ Transforms basic, one-line image ideas into comprehensive English prompts optimi
 ### 3. User Notes
 - The output is a working draft designed for quick review and adaptation.
 - Adjust the aspect ratio tags (`--ar`) according to your target display platform.
+- Midjourney v7 is the pinned default (`--v 7`). In V7, `--no` is weak (about −0.5 weight) — describe what you want positively instead of relying on negatives; use `--style raw` for realistic results.
 
 ---
 

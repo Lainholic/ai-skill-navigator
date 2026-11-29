@@ -45,5 +45,5 @@ Converts chaotic monologues, quick voice transcripts, and raw meeting notes into
 ---
 
 ### 🛠️ Quick Customization Tips
-- **[Reminders CLI Syntax]**: "Convert output items into Apple Reminders CLI arguments."
+- **[Reminders Import]**: "Convert output items into `remindctl` commands (`brew install steipete/tap/remindctl`, macOS only), or AppleScript / the Shortcuts CLI as the built-in alternative. There is no official Apple Reminders CLI."
 - **[Pomodoro Slicing]**: "Divide the top 3 core missions into 25-minute Pomodoro focus sprints."

@@ -34,6 +34,7 @@ Transforms presentation ideas into structured, slide-by-slide narrative outlines
 ### 3. User Notes
 - The output is a working draft designed for quick review and adaptation.
 - Copy text blocks directly into slide placeholders and presenter note panels.
+- This skill outputs markdown cards only — it never produces a .pptx file.
 
 ---
 
