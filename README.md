@@ -1,9 +1,11 @@
 # AI Skill Navigator
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Open Source](https://img.shields.io/badge/Open%20Source-Curated%20Skills-2ea44f.svg)](#)
-[![Compatibility](https://img.shields.io/badge/Compatible-Claude%20Code%20%7C%20Cursor%20%7C%20Antigravity-orange.svg)](#)
-[![Vertex AI Live Verified](https://img.shields.io/badge/Vertex%20AI-gemini--3.8--flash%20Verified%20(45%2F45)-4285F4.svg?logo=googlecloud&logoColor=white)](https://synapse-creative.com/skills)
+[![Validate Skills](https://github.com/Lainholic/ai-skill-navigator/actions/workflows/validate.yml/badge.svg)](https://github.com/Lainholic/ai-skill-navigator/actions/workflows/validate.yml)
+[![Agent Skills Standard](https://img.shields.io/badge/Standard-Agent%20Skills%20(AAIF)-2ea44f.svg)](https://agentskills.io)
+[![Supply Chain](https://img.shields.io/badge/Supply%20Chain-Zero%20Binary%20Audited-1f883d.svg)](tests/validate_skills.py)
+[![Compatibility](https://img.shields.io/badge/Compatible-Claude%20Code%20%7C%20Codex%20%7C%20Cursor%20%7C%20Antigravity-orange.svg)](#)
+[![Vertex AI Live Verified](https://img.shields.io/badge/Vertex%20AI-gemini--3.8--flash%20Verified%20(45%2F48)-4285F4.svg?logo=googlecloud&logoColor=white)](https://synapse-creative.com/skills)
 
 [English](#english) | [한국어](#한국어)
 
@@ -19,12 +21,24 @@ Explore our bilingual (English and Korean) collection of AI agent skills (`SKILL
 - 🎮 [**Game Dev & Worldbuilding**](#03-game-dev-and-worldbuilding)
 - 🎨 [**Creative & Visual Arts**](#04-creative-and-visual-content-design-and-media)
 
-**How to get started in 1 minute:**
-1. Pick a skill folder from the `skills/en` directory.
-2. Drop it into your AI agent's skills directory (e.g., `.claude/skills/`, `.cursor/skills/`).
-3. Call it in your prompt! Example: `@brand-guidelines audit this markdown document`.
+**How to get started in 1 minute (One-Click CLI or Manual):**
 
-Compatible with Claude Code, Cursor, Antigravity, and other Agent Skills tools.
+```bash
+# English skills (via skills.sh / vercel-labs/skills CLI)
+npx skills add Lainholic/ai-skill-navigator --list
+npx skills add Lainholic/ai-skill-navigator --skill decision-assumption-audit
+npx skills add Lainholic/ai-skill-navigator --skill "*"          # Install all 48 EN skills
+
+# Korean skills (explicit subpath to avoid bilingual slug collision)
+npx skills add https://github.com/Lainholic/ai-skill-navigator/tree/main/skills/ko --list
+npx skills add https://github.com/Lainholic/ai-skill-navigator/tree/main/skills/ko --skill decision-assumption-audit
+npx skills add https://github.com/Lainholic/ai-skill-navigator/tree/main/skills/ko --skill "*"
+```
+
+* **Manual Install**: Copy any folder from `skills/en/` or `skills/ko/` into `.agents/skills/`, `.claude/skills/`, or `.cursor/skills/`.
+* **Supply-Chain Transparency**: Pure Markdown specs (+ optional zero-dependency reference example in `ai-meeting-room/examples/`). Every push runs [tests/validate_skills.py](tests/validate_skills.py) in GitHub Actions to verify bilingual parity, YAML frontmatter, zero compiled binaries, and zero leaked secrets or private paths.
+
+Compatible with Claude Code, OpenAI Codex, Cursor, GitHub Copilot, Antigravity, and other [Agent Skills (AAIF)](https://agentskills.io) runtimes.
 
 ---
 
@@ -131,6 +145,7 @@ To use it, add the [English skill](skills/en/02_utility/ai-meeting-room/SKILL.md
 | 7 | **Skill Creator** | `skill-creator` | [SKILL.md](skills/en/00_core_official/skill-creator/SKILL.md) | [📊 Eval & Limits](EVALUATION.md#skill-creator) |
 | 8 | **Theme Factory** | `theme-factory` | [SKILL.md](skills/en/00_core_official/theme-factory/SKILL.md) | [📊 Eval & Limits](EVALUATION.md#theme-factory) |
 | 9 | **Decision & Assumption Audit** | `decision-assumption-audit` | [SKILL.md](skills/en/00_core_official/decision-assumption-audit/SKILL.md) | [📊 Eval & Limits](EVALUATION.md#decision-assumption-audit) |
+| 10 | **Senior Mode** | `senior-mode` | [SKILL.md](skills/en/00_core_official/senior-mode/SKILL.md) | Pending Live Eval |
 
 #### 💡 About `decision-assumption-audit`
 Inspired by Addy Osmani's essay *"Critical thinking when agents do the work"*, this skill enforces an evidence-based introspection protocol:
@@ -167,6 +182,7 @@ Inspired by Addy Osmani's essay *"Critical thinking when agents do the work"*, t
 | 7 | **Social Thread Splitter** | `social-thread-formatter` | [SKILL.md](skills/en/02_utility/social-thread-formatter/SKILL.md) | [📊 Eval & Limits](EVALUATION.md#social-thread-formatter) |
 | 8 | **Thread Noise Reducer** | `thread-meeting-summarizer` | [SKILL.md](skills/en/02_utility/thread-meeting-summarizer/SKILL.md) | [📊 Eval & Limits](EVALUATION.md#thread-meeting-summarizer) |
 | 9 | **AI Meeting Room Builder** | `ai-meeting-room` | [SKILL.md](skills/en/02_utility/ai-meeting-room/SKILL.md) | [📊 Eval & Limits](EVALUATION.md#ai-meeting-room) |
+| 10 | **Startup Lens (MVP Scope Gate)** | `startup-lens` | [SKILL.md](skills/en/02_utility/startup-lens/SKILL.md) | Pending Live Eval |
 
 ### 03. Game Dev and Worldbuilding (Narrative and Mechanics)
 > Assists creators with game balance, encounter outlines, quest structures, and dialogue formatting to save you time.
@@ -182,6 +198,7 @@ Inspired by Addy Osmani's essay *"Critical thinking when agents do the work"*, t
 | 7 | **RPG Maker XP Event Builder** | `rpg-dialogue-formatter` | [SKILL.md](skills/en/03_gamedev/rpg-dialogue-formatter/SKILL.md) | [📊 Eval & Limits](EVALUATION.md#rpg-dialogue-formatter) |
 | 8 | **DnD Oracle** | `ttrpg-encounter-helper` | [SKILL.md](skills/en/03_gamedev/ttrpg-encounter-helper/SKILL.md) | [📊 Eval & Limits](EVALUATION.md#ttrpg-encounter-helper) |
 | 9 | **Procedural Pixel FX & Action Choreographer** | `pixelfx` | [SKILL.md](skills/en/03_gamedev/pixelfx/SKILL.md) | [📊 Eval & Limits](EVALUATION.md#pixelfx) |
+| 10 | **SillyTavern Character Card Maker** | `sillytavern-card-maker` | [SKILL.md](skills/en/03_gamedev/sillytavern-card-maker/SKILL.md) | Pending Live Eval |
 
 ### 04. Creative and Visual Content (Design and Media)
 > Utilities for SVG icons, moodboard palettes, visual prompt optimization, sensory lexicons, and short-form video breakdown to save you time.
@@ -203,6 +220,8 @@ Inspired by Addy Osmani's essay *"Critical thinking when agents do the work"*, t
 
 Additional catalogs and reference registries for expanding beyond this collection:
 
+- [Agent Skills Open Standard (agentskills.io)](https://agentskills.io): Official open specification stewarded by the Agentic AI Foundation (AAIF / Linux Foundation).
+- [skills.sh](https://skills.sh): Open Agent Skills directory and `npx skills` CLI ecosystem.
 - [Awesome MCP Servers](https://github.com/punkpeye/awesome-mcp-servers): Community collection of Model Context Protocol servers for databases, browser automation, and developer tools.
 - [MCP reference servers](https://github.com/modelcontextprotocol/servers): Official reference implementations for filesystems, Git, database connectors, and memory.
 - [PulseMCP](https://www.pulsemcp.com/) and [Glama](https://glama.ai/mcp/servers): Directory tracking MCP server rankings, updates, and specifications.
@@ -220,10 +239,17 @@ Additional catalogs and reference registries for expanding beyond this collectio
 - **인터랙티브 웹 뷰어**: [**synapse-creative.com/skills**](https://synapse-creative.com/skills)에서 45종 전수의 실전 인풋 3종, 원문 아웃풋, 한계점을 클릭 한 번으로 확인하고 복사할 수 있습니다.
 
 
-### 사용 방법
-1. 필요한 도구를 `skills/ko/<카테고리>/<스킬이름>/SKILL.md`에서 확인합니다.
-2. 시스템 프롬프트 또는 에이전트 지침 폴더에 복사해 넣습니다.
-3. 각 스킬의 안내에 따라 에이전트에게 작업을 요청합니다. AI 회의실 스킬은 맞춤형 프로그램 제작 지침과 함께 즉시 실행 가능한 `examples/` 예시 앱을 포함합니다.
+### 사용 방법 (원클릭 CLI 또는 수동 복사)
+
+```bash
+# 한국어 스킬 목록 확인 및 원클릭 설치 (skills.sh CLI)
+npx skills add https://github.com/Lainholic/ai-skill-navigator/tree/main/skills/ko --list
+npx skills add https://github.com/Lainholic/ai-skill-navigator/tree/main/skills/ko --skill decision-assumption-audit
+npx skills add https://github.com/Lainholic/ai-skill-navigator/tree/main/skills/ko --skill "*"   # 48종 전체 설치
+```
+
+1. 위 CLI 명령으로 원하는 스킬을 바로 설치하거나, `skills/ko/<카테고리>/<스킬이름>/SKILL.md` 폴더를 에이전트 스킬 폴더(`.agents/skills/`, `.claude/skills/`, `.cursor/skills/`)에 복사합니다.
+2. 모든 변경 사항은 GitHub Actions CI([tests/validate_skills.py](tests/validate_skills.py))로 한/영 대칭성, YAML 규격, 컴파일 바이너리·시크릿·개인경로 0건을 자동 검증합니다.
 
 #### 💡 실무 꿀팁: AI가 스킬을 건너뛰지 않고 먼저 제안하게 만드는 프롬프트 규칙
 에이전트에 스킬을 아무리 많이 넣어둬도, AI는 자체 지식으로 아는 척하며 코드를 곧바로 작성해 버리는 경우가 많습니다. 자신의 에이전트 규칙 파일(`.cursorrules`, `CLAUDE.md`, `AGENTS.md`)에 아래 규칙을 넣어두면, AI가 작업 착수 전 **스킬을 먼저 스캔하여 메인 추천 + 연계 옵션을 브리핑하고 사용자 승인을 구하도록 강제**할 수 있습니다.
@@ -276,6 +302,7 @@ Additional catalogs and reference registries for expanding beyond this collectio
 | 7 | **AI 스킬 생성기** | `skill-creator` | [SKILL.md](skills/ko/00_core_official/skill-creator/SKILL.md) | [📊 실측값 & 한계 보기](EVALUATION.md#skill-creator) |
 | 8 | **컬러 팔레트 & 무드보드 생성기** | `theme-factory` | [SKILL.md](skills/ko/00_core_official/theme-factory/SKILL.md) | [📊 실측값 & 한계 보기](EVALUATION.md#theme-factory) |
 | 9 | **에이전트 임의결정 및 가정 감사기** | `decision-assumption-audit` | [SKILL.md](skills/ko/00_core_official/decision-assumption-audit/SKILL.md) | [📊 실측값 & 한계 보기](EVALUATION.md#decision-assumption-audit) |
+| 10 | **시니어 엔지니어 모드** | `senior-mode` | [SKILL.md](skills/ko/00_core_official/senior-mode/SKILL.md) | 실측 예정 |
 
 #### 💡 `decision-assumption-audit` 안내
 Addy Osmani의 에세이 *"Critical thinking when agents do the work"*에서 영감을 받아 제작된 에이전트 의사결정 감사 프로토콜입니다:
@@ -312,6 +339,7 @@ Addy Osmani의 에세이 *"Critical thinking when agents do the work"*에서 영
 | 7 | **소셜 스레드 분할기** | `social-thread-formatter` | [SKILL.md](skills/ko/02_utility/social-thread-formatter/SKILL.md) | [📊 실측값 & 한계 보기](EVALUATION.md#social-thread-formatter) |
 | 8 | **업무 스레드 및 회의록 정리기** | `thread-meeting-summarizer` | [SKILL.md](skills/ko/02_utility/thread-meeting-summarizer/SKILL.md) | [📊 실측값 & 한계 보기](EVALUATION.md#thread-meeting-summarizer) |
 | 9 | **AI 회의실 제작 스킬** | `ai-meeting-room` | [SKILL.md](skills/ko/02_utility/ai-meeting-room/SKILL.md) | [📊 실측값 & 한계 보기](EVALUATION.md#ai-meeting-room) |
+| 10 | **스타트업 렌즈 (MVP 스코프 컷)** | `startup-lens` | [SKILL.md](skills/ko/02_utility/startup-lens/SKILL.md) | 실측 예정 |
 
 ### 03. 게임 및 세계관 (Game Dev and Worldbuilding)
 > TRPG 룰, 수치 밸런스, 퀘스트 구조화 등 창작자의 기초 설계.
@@ -327,6 +355,7 @@ Addy Osmani의 에세이 *"Critical thinking when agents do the work"*에서 영
 | 7 | **RPG 메이커 퀘스트 이벤트 생성기** | `rpg-dialogue-formatter` | [SKILL.md](skills/ko/03_gamedev/rpg-dialogue-formatter/SKILL.md) | [📊 실측값 & 한계 보기](EVALUATION.md#rpg-dialogue-formatter) |
 | 8 | **즉흥 TRPG 인카운터 생성기** | `ttrpg-encounter-helper` | [SKILL.md](skills/ko/03_gamedev/ttrpg-encounter-helper/SKILL.md) | [📊 실측값 & 한계 보기](EVALUATION.md#ttrpg-encounter-helper) |
 | 9 | **픽셀 아트 VFX & 타격감 생성기** | `pixelfx` | [SKILL.md](skills/ko/03_gamedev/pixelfx/SKILL.md) | [📊 실측값 & 한계 보기](EVALUATION.md#pixelfx) |
+| 10 | **실리태번 캐릭터 카드 제작기** | `sillytavern-card-maker` | [SKILL.md](skills/ko/03_gamedev/sillytavern-card-maker/SKILL.md) | 실측 예정 |
 
 ### 04. 창작 및 비주얼 (Creative and Visual Content)
 > SVG 아이콘, 무드보드 배색, 프롬프트 최적화, 숏폼 영상 분해 등 시각 콘텐츠 제작의 고민.
@@ -350,6 +379,8 @@ Addy Osmani의 에세이 *"Critical thinking when agents do the work"*에서 영
 
 이 모음 외에 추가적인 도구나 상위 생태계가 필요할 때 참고할 수 있는 저장소입니다.
 
+- [Agent Skills 오픈 표준 (agentskills.io)](https://agentskills.io): Linux Foundation 산하 에이전틱 AI 재단(AAIF)에서 관리하는 공식 스킬 표준 규격입니다.
+- [skills.sh](https://skills.sh): `npx skills` CLI와 연동되는 오픈 에이전트 스킬 디렉터리입니다.
 - [스킬북 (SkillBook)](https://www.getskillbook.com/) (꼬마봇 [@BBBang9900](https://twitter.com/BBBang9900)): 기획, 문서 작성, 일상 업무에 맞춘 한국어 AI 도구와 프롬프트 모음입니다.
 - [Awesome MCP Servers](https://github.com/punkpeye/awesome-mcp-servers): 데이터베이스, 브라우저 제어 등 오픈소스 MCP 서버 모음입니다.
 - [MCP 레퍼런스 서버](https://github.com/modelcontextprotocol/servers): 파일시스템, Git, 메모리 등 MCP 공식 레퍼런스 서버 구현체 모음입니다.
@@ -359,7 +390,7 @@ Addy Osmani의 에세이 *"Critical thinking when agents do the work"*에서 영
 
 ## Acknowledgements
 
-- Agent Skills specification by Anthropic (agentskills.io)
+- Agent Skills open specification ([agentskills.io](https://agentskills.io), stewarded by AAIF / Linux Foundation)
 - Korean practical AI workflows & prompt curation by [SkillBook (스킬북)](https://www.getskillbook.com/)
 - Open-source inspirations from community collections:
   - punkpeye/awesome-mcp-servers
