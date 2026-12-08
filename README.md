@@ -27,7 +27,7 @@ Explore our bilingual (English and Korean) collection of AI agent skills (`SKILL
 # English skills (via skills.sh / vercel-labs/skills CLI)
 npx skills add Lainholic/ai-skill-navigator --list
 npx skills add Lainholic/ai-skill-navigator --skill decision-assumption-audit
-npx skills add Lainholic/ai-skill-navigator --skill "*"          # Install all 48 EN skills
+npx skills add Lainholic/ai-skill-navigator --skill "*"          # Install all 49 EN skills
 
 # Korean skills (explicit subpath to avoid bilingual slug collision)
 npx skills add https://github.com/Lainholic/ai-skill-navigator/tree/main/skills/ko --list
@@ -183,6 +183,7 @@ Inspired by Addy Osmani's essay *"Critical thinking when agents do the work"*, t
 | 8 | **Thread Noise Reducer** | `thread-meeting-summarizer` | [SKILL.md](skills/en/02_utility/thread-meeting-summarizer/SKILL.md) | [📊 Eval & Limits](EVALUATION.md#thread-meeting-summarizer) |
 | 9 | **AI Meeting Room Builder** | `ai-meeting-room` | [SKILL.md](skills/en/02_utility/ai-meeting-room/SKILL.md) | [📊 Eval & Limits](EVALUATION.md#ai-meeting-room) |
 | 10 | **Startup Lens (MVP Scope Gate)** | `startup-lens` | [SKILL.md](skills/en/02_utility/startup-lens/SKILL.md) | Pending Live Eval |
+| 11 | **Verbal Tic (Korean Writing Checklist)** | `verbal-tic` | [SKILL.md](skills/en/02_utility/verbal-tic/SKILL.md) | [🌐 Web & Repo](https://github.com/Lainholic/verbal-tic) |
 
 ### 03. Game Dev and Worldbuilding (Narrative and Mechanics)
 > Assists creators with game balance, encounter outlines, quest structures, and dialogue formatting to save you time.
@@ -245,7 +246,7 @@ Additional catalogs and reference registries for expanding beyond this collectio
 # 한국어 스킬 목록 확인 및 원클릭 설치 (skills.sh CLI)
 npx skills add https://github.com/Lainholic/ai-skill-navigator/tree/main/skills/ko --list
 npx skills add https://github.com/Lainholic/ai-skill-navigator/tree/main/skills/ko --skill decision-assumption-audit
-npx skills add https://github.com/Lainholic/ai-skill-navigator/tree/main/skills/ko --skill "*"   # 48종 전체 설치
+npx skills add https://github.com/Lainholic/ai-skill-navigator/tree/main/skills/ko --skill "*"   # 49종 전체 설치
 ```
 
 1. 위 CLI 명령으로 원하는 스킬을 바로 설치하거나, `skills/ko/<카테고리>/<스킬이름>/SKILL.md` 폴더를 에이전트 스킬 폴더(`.agents/skills/`, `.claude/skills/`, `.cursor/skills/`)에 복사합니다.
@@ -340,6 +341,7 @@ Addy Osmani의 에세이 *"Critical thinking when agents do the work"*에서 영
 | 8 | **업무 스레드 및 회의록 정리기** | `thread-meeting-summarizer` | [SKILL.md](skills/ko/02_utility/thread-meeting-summarizer/SKILL.md) | [📊 실측값 & 한계 보기](EVALUATION.md#thread-meeting-summarizer) |
 | 9 | **AI 회의실 제작 스킬** | `ai-meeting-room` | [SKILL.md](skills/ko/02_utility/ai-meeting-room/SKILL.md) | [📊 실측값 & 한계 보기](EVALUATION.md#ai-meeting-room) |
 | 10 | **스타트업 렌즈 (MVP 스코프 컷)** | `startup-lens` | [SKILL.md](skills/ko/02_utility/startup-lens/SKILL.md) | 실측 예정 |
+| 11 | **버발틱 (한국어 윤문 점검표)** | `verbal-tic` | [SKILL.md](skills/ko/02_utility/verbal-tic/SKILL.md) | [🌐 웹 & 저장소](https://github.com/Lainholic/verbal-tic) |
 
 ### 03. 게임 및 세계관 (Game Dev and Worldbuilding)
 > TRPG 룰, 수치 밸런스, 퀘스트 구조화 등 창작자의 기초 설계.
