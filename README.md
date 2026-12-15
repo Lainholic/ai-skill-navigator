@@ -4,8 +4,8 @@
 [![Validate Skills](https://github.com/Lainholic/ai-skill-navigator/actions/workflows/validate.yml/badge.svg)](https://github.com/Lainholic/ai-skill-navigator/actions/workflows/validate.yml)
 [![Agent Skills Standard](https://img.shields.io/badge/Standard-Agent%20Skills%20(AAIF)-2ea44f.svg)](https://agentskills.io)
 [![Supply Chain](https://img.shields.io/badge/Supply%20Chain-Zero%20Binary%20Audited-1f883d.svg)](tests/validate_skills.py)
-[![Compatibility](https://img.shields.io/badge/Compatible-Claude%20Code%20%7C%20Codex%20%7C%20Cursor%20%7C%20Antigravity-orange.svg)](#)
-[![Vertex AI Live Verified](https://img.shields.io/badge/Vertex%20AI-gemini--3.8--flash%20Verified%20(45%2F48)-4285F4.svg?logo=googlecloud&logoColor=white)](https://synapse-creative.com/skills)
+[![Compatibility](https://img.shields.io/badge/Compatible-Claude%20Code%20%7C%20Codex%20%7C%20Hermes%20%7C%20OpenClaw%20%7C%20Cursor%20%7C%20Antigravity-orange.svg)](#)
+[![Vertex AI Live Verified](https://img.shields.io/badge/Vertex%20AI-gemini--3.8--flash%20Verified%20(45%2F50)-4285F4.svg?logo=googlecloud&logoColor=white)](https://synapse-creative.com/skills)
 
 [English](#english) | [한국어](#한국어)
 
@@ -27,7 +27,7 @@ Explore our bilingual (English and Korean) collection of AI agent skills (`SKILL
 # English skills (via skills.sh / vercel-labs/skills CLI)
 npx skills add Lainholic/ai-skill-navigator --list
 npx skills add Lainholic/ai-skill-navigator --skill decision-assumption-audit
-npx skills add Lainholic/ai-skill-navigator --skill "*"          # Install all 49 EN skills
+npx skills add Lainholic/ai-skill-navigator --skill "*"          # Install all 50 EN skills
 
 # Korean skills (explicit subpath to avoid bilingual slug collision)
 npx skills add https://github.com/Lainholic/ai-skill-navigator/tree/main/skills/ko --list
@@ -38,7 +38,7 @@ npx skills add https://github.com/Lainholic/ai-skill-navigator/tree/main/skills/
 * **Manual Install**: Copy any folder from `skills/en/` or `skills/ko/` into `.agents/skills/`, `.claude/skills/`, or `.cursor/skills/`.
 * **Supply-Chain Transparency**: Pure Markdown specs (+ optional zero-dependency reference example in `ai-meeting-room/examples/`). Every push runs [tests/validate_skills.py](tests/validate_skills.py) in GitHub Actions to verify bilingual parity, YAML frontmatter, zero compiled binaries, and zero leaked secrets or private paths.
 
-Compatible with Claude Code, OpenAI Codex, Cursor, GitHub Copilot, Antigravity, and other [Agent Skills (AAIF)](https://agentskills.io) runtimes.
+Compatible with Claude Code, OpenAI Codex, Hermes Agent, OpenClaw, Cursor, GitHub Copilot, Antigravity, and other [Agent Skills (AAIF)](https://agentskills.io) runtimes.
 
 ---
 
@@ -90,16 +90,18 @@ skills/
 # English Catalog
 
 ### 🔬 Production-Grade Live Verification (Vertex AI `gemini-3.8-flash`)
-All 45 skills have been rigorously benchmarked and live-verified on Google Cloud Vertex AI using the **`gemini-3.8-flash`** runtime (Verified: 2026-11-15).
+45 of the 50 skills have been rigorously benchmarked and live-verified on Google Cloud Vertex AI using the **`gemini-3.8-flash`** runtime (Verified: 2026-11-15; 5 new skills added in Dec 2026).
 - **Zero Hallucination / Real Outputs**: Every skill deliverable is an unedited, standalone production artifact (pure inline SVG vectors, complete C# scripts, full game design specs, JSON schemas).
 - **Failure Modes & Technical Limits**: Honestly documents 3 candid runtime constraints per skill (e.g. geometric precision, cross-browser CSS leakage, context bleed).
-- **Interactive Live Viewer**: Explore prompts, raw outputs, and failure modes interactively at [**synapse-creative.com/skills**](https://synapse-creative.com/skills).
+- **Interactive Live Viewer**: Explore all 50 skills, one-click CLI installs, prompts, raw outputs, and failure modes interactively at [**synapse-creative.com/skills**](https://synapse-creative.com/skills).
 
 
 ## 1-Minute Quick Start (Where to Put & How to Run)
 
 | Editor / Agent | Where to drop the folder | Invocation Example |
 | :--- | :--- | :--- |
+| **Hermes Agent** | `~/.hermes/skills/<skill-name>/SKILL.md` | `"Use brand-guidelines to review this draft and refine the tone"` |
+| **OpenClaw** | `.openclaw/skills/<skill-name>/SKILL.md` | `"Use brand-guidelines to review this draft and refine the tone"` |
 | **Antigravity / Codex** | `.agents/skills/<skill-name>/SKILL.md` | `"Use brand-guidelines to review this draft and refine the tone"` |
 | **Cursor** | `.cursor/skills/<skill-name>/SKILL.md` | `"Use brand-guidelines to audit this document against our tone standards"` |
 | **Windsurf (now Devin Desktop)** | `.devin/skills/<skill-name>/SKILL.md` | `"Use brand-guidelines to audit this document against our tone standards"` |
@@ -184,6 +186,7 @@ Inspired by Addy Osmani's essay *"Critical thinking when agents do the work"*, t
 | 9 | **AI Meeting Room Builder** | `ai-meeting-room` | [SKILL.md](skills/en/02_utility/ai-meeting-room/SKILL.md) | [📊 Eval & Limits](EVALUATION.md#ai-meeting-room) |
 | 10 | **Startup Lens (MVP Scope Gate)** | `startup-lens` | [SKILL.md](skills/en/02_utility/startup-lens/SKILL.md) | Pending Live Eval |
 | 11 | **Verbal Tic (Korean Writing Checklist)** | `verbal-tic` | [SKILL.md](skills/en/02_utility/verbal-tic/SKILL.md) | [🌐 Web & Repo](https://github.com/Lainholic/verbal-tic) |
+| 12 | **Universal MCU Breadboard Assistant** | `arduino-breadboard-skill` | [SKILL.md](skills/en/02_utility/arduino-breadboard-skill/SKILL.md) | [🔌 Standalone Repo](https://github.com/Lainholic/arduino-breadboard-skill) |
 
 ### 03. Game Dev and Worldbuilding (Narrative and Mechanics)
 > Assists creators with game balance, encounter outlines, quest structures, and dialogue formatting to save you time.
@@ -234,10 +237,10 @@ Additional catalogs and reference registries for expanding beyond this collectio
 # 한국어 카탈로그
 
 ### 🔬 프로덕션 실기 전수 검증 기록 (Vertex AI `gemini-3.8-flash`)
-45종 스킬 전체를 Google Cloud Vertex AI **`gemini-3.8-flash`** 런타임(검증일: 2026-11-15)에서 1:1로 직접 구동하여 실측을 완료했습니다.
+50종 스킬 중 기본 45종을 Google Cloud Vertex AI **`gemini-3.8-flash`** 런타임(검증일: 2026-11-15)에서 1:1로 직접 구동하여 실측을 완료했습니다. *(신규 5종은 2026년 12월 추가)*
 - **날것 그대로의 실전 산출물**: 임의 요약이나 메타 설명을 일절 배제하고, 모델이 프롬프트를 수행하여 직접 출력한 완성형 코드(순수 인라인 SVG, C# 유니티 스크립트, 마크다운 룰북, 스키마 등)를 100% 보존 탑재했습니다.
 - **솔직한 한계점 (Failure Modes)**: 실무 현장에서 실제로 부딪히는 구체적 기술 한계 3종을 가감 없이 기록했습니다.
-- **인터랙티브 웹 뷰어**: [**synapse-creative.com/skills**](https://synapse-creative.com/skills)에서 45종 전수의 실전 인풋 3종, 원문 아웃풋, 한계점을 클릭 한 번으로 확인하고 복사할 수 있습니다.
+- **인터랙티브 웹 뷰어**: [**synapse-creative.com/skills**](https://synapse-creative.com/skills)에서 50종 전체 카탈로그, 원클릭 CLI 설치, 45종 실전 인풋 3종·원문 아웃풋·한계점을 클릭 한 번으로 확인하고 복사할 수 있습니다.
 
 
 ### 사용 방법 (원클릭 CLI 또는 수동 복사)
@@ -246,7 +249,7 @@ Additional catalogs and reference registries for expanding beyond this collectio
 # 한국어 스킬 목록 확인 및 원클릭 설치 (skills.sh CLI)
 npx skills add https://github.com/Lainholic/ai-skill-navigator/tree/main/skills/ko --list
 npx skills add https://github.com/Lainholic/ai-skill-navigator/tree/main/skills/ko --skill decision-assumption-audit
-npx skills add https://github.com/Lainholic/ai-skill-navigator/tree/main/skills/ko --skill "*"   # 49종 전체 설치
+npx skills add https://github.com/Lainholic/ai-skill-navigator/tree/main/skills/ko --skill "*"   # 50종 전체 설치
 ```
 
 1. 위 CLI 명령으로 원하는 스킬을 바로 설치하거나, `skills/ko/<카테고리>/<스킬이름>/SKILL.md` 폴더를 에이전트 스킬 폴더(`.agents/skills/`, `.claude/skills/`, `.cursor/skills/`)에 복사합니다.
@@ -342,6 +345,7 @@ Addy Osmani의 에세이 *"Critical thinking when agents do the work"*에서 영
 | 9 | **AI 회의실 제작 스킬** | `ai-meeting-room` | [SKILL.md](skills/ko/02_utility/ai-meeting-room/SKILL.md) | [📊 실측값 & 한계 보기](EVALUATION.md#ai-meeting-room) |
 | 10 | **스타트업 렌즈 (MVP 스코프 컷)** | `startup-lens` | [SKILL.md](skills/ko/02_utility/startup-lens/SKILL.md) | 실측 예정 |
 | 11 | **버발틱 (한국어 윤문 점검표)** | `verbal-tic` | [SKILL.md](skills/ko/02_utility/verbal-tic/SKILL.md) | [🌐 웹 & 저장소](https://github.com/Lainholic/verbal-tic) |
+| 12 | **공용 MCU 빵판 어시스턴트** | `arduino-breadboard-skill` | [SKILL.md](skills/ko/02_utility/arduino-breadboard-skill/SKILL.md) | [🔌 단독 저장소](https://github.com/Lainholic/arduino-breadboard-skill) |
 
 ### 03. 게임 및 세계관 (Game Dev and Worldbuilding)
 > TRPG 룰, 수치 밸런스, 퀘스트 구조화 등 창작자의 기초 설계.
