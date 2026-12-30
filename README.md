@@ -5,7 +5,7 @@
 [![Agent Skills Standard](https://img.shields.io/badge/Standard-Agent%20Skills%20(AAIF)-2ea44f.svg)](https://agentskills.io)
 [![Supply Chain](https://img.shields.io/badge/Supply%20Chain-Zero%20Binary%20Audited-1f883d.svg)](tests/validate_skills.py)
 [![Compatibility](https://img.shields.io/badge/Compatible-Claude%20Code%20%7C%20Codex%20%7C%20Hermes%20%7C%20OpenClaw%20%7C%20Cursor%20%7C%20Antigravity-orange.svg)](#)
-[![Vertex AI Live Verified](https://img.shields.io/badge/Vertex%20AI-gemini--3.8--flash%20Verified%20(45%2F53)-4285F4.svg?logo=googlecloud&logoColor=white)](https://synapse-creative.com/skills)
+[![Vertex AI Live Verified](https://img.shields.io/badge/Vertex%20AI-gemini--3.8--flash%20Verified%20(45%2F57)-4285F4.svg?logo=googlecloud&logoColor=white)](https://synapse-creative.com/skills)
 
 [English](#english) | [한국어](#한국어)
 
@@ -27,7 +27,7 @@ Explore our bilingual (English and Korean) collection of AI agent skills (`SKILL
 # English skills (via skills.sh / vercel-labs/skills CLI)
 npx skills add Lainholic/ai-skill-navigator --list
 npx skills add Lainholic/ai-skill-navigator --skill decision-assumption-audit
-npx skills add Lainholic/ai-skill-navigator --skill "*"          # Install all 53 EN skills
+npx skills add Lainholic/ai-skill-navigator --skill "*"          # Install all 57 EN skills
 
 # Korean skills (explicit subpath to avoid bilingual slug collision)
 npx skills add https://github.com/Lainholic/ai-skill-navigator/tree/main/skills/ko --list
@@ -90,10 +90,10 @@ skills/
 # English Catalog
 
 ### 🔬 Production-Grade Live Verification (Vertex AI `gemini-3.8-flash`)
-45 of the 53 skills have been rigorously benchmarked and live-verified on Google Cloud Vertex AI using the **`gemini-3.8-flash`** runtime (Verified: 2026-11-15; 8 new workflow & tool-backed skills added in Dec 2026).
+45 of the 57 skills have been rigorously benchmarked and live-verified on Google Cloud Vertex AI using the **`gemini-3.8-flash`** runtime (Verified: 2026-11-15; 12 new workflow & tool-backed skills added in Dec 2026 are not yet live-verified).
 - **Zero Hallucination / Real Outputs**: Every skill deliverable is an unedited, standalone production artifact (pure inline SVG vectors, complete C# scripts, full game design specs, JSON schemas).
 - **Failure Modes & Technical Limits**: Honestly documents 3 candid runtime constraints per skill (e.g. geometric precision, cross-browser CSS leakage, context bleed).
-- **Interactive Live Viewer**: Explore all 53 skills, starter packs, one-click CLI installs, prompts, raw outputs, and failure modes interactively at [**synapse-creative.com/skills**](https://synapse-creative.com/skills).
+- **Interactive Live Viewer**: Explore all 57 skills, starter packs, one-click CLI installs, prompts, raw outputs, and failure modes interactively at [**synapse-creative.com/skills**](https://synapse-creative.com/skills).
 
 
 ## 1-Minute Quick Start (Where to Put & How to Run)
@@ -148,6 +148,7 @@ To use it, add the [English skill](skills/en/02_utility/ai-meeting-room/SKILL.md
 | 8 | **Theme Factory** | `theme-factory` | [SKILL.md](skills/en/00_core_official/theme-factory/SKILL.md) | [📊 Eval & Limits](EVALUATION.md#theme-factory) |
 | 9 | **Decision & Assumption Audit** | `decision-assumption-audit` | [SKILL.md](skills/en/00_core_official/decision-assumption-audit/SKILL.md) | [📊 Eval & Limits](EVALUATION.md#decision-assumption-audit) |
 | 10 | **Senior Mode** | `senior-mode` | [SKILL.md](skills/en/00_core_official/senior-mode/SKILL.md) | Pending Live Eval |
+| 11 | **Synapse Harness (Local Check + Adversarial Review)** | `synapse-harness` | [SKILL.md](skills/en/00_core_official/synapse-harness/SKILL.md) | [🛡️ Standalone Repo](https://github.com/Lainholic/synapse-harness) |
 
 #### 💡 About `decision-assumption-audit`
 Inspired by Addy Osmani's essay *"Critical thinking when agents do the work"*, this skill enforces an evidence-based introspection protocol:
@@ -189,6 +190,8 @@ Inspired by Addy Osmani's essay *"Critical thinking when agents do the work"*, t
 | 12 | **Universal MCU Breadboard Assistant** | `arduino-breadboard-skill` | [SKILL.md](skills/en/02_utility/arduino-breadboard-skill/SKILL.md) | [🔌 Standalone Repo](https://github.com/Lainholic/arduino-breadboard-skill) |
 | 13 | **Prompt Cache Check (API Cache & Cost Auditor)** | `prompt-cache-check` | [SKILL.md](skills/en/02_utility/prompt-cache-check/SKILL.md) | [⚡ Standalone Repo](https://github.com/Lainholic/prompt-cache-check) |
 | 14 | **Hardware-Aware Local AI Setup** | `fit-uncensored-ai` | [SKILL.md](skills/en/02_utility/fit-uncensored-ai/SKILL.md) | [🖥️ Standalone Repo](https://github.com/Lainholic/fit-uncensored-ai) |
+| 15 | **StretchQuest (Floating Stretch Break Timer)** | `stretch-quest` | [SKILL.md](skills/en/02_utility/stretch-quest/SKILL.md) | [🧘 Standalone Repo](https://github.com/Lainholic/stretch-quest) |
+| 16 | **Muse XKit i18n (Login-Free X Reader)** | `muse-xkit-i18n` | [SKILL.md](skills/en/02_utility/muse-xkit-i18n/SKILL.md) | [🐦 Standalone Repo](https://github.com/Lainholic/muse-xkit-i18n) |
 
 ### 03. Game Dev and Worldbuilding (Narrative and Mechanics)
 > Assists creators with game balance, encounter outlines, quest structures, and dialogue formatting to save you time.
@@ -222,6 +225,7 @@ Inspired by Addy Osmani's essay *"Critical thinking when agents do the work"*, t
 | 9 | **2.5D Layer Decomposer** | `2.5d-layer-decomposer` | [SKILL.md](skills/en/04_creative_arts/2.5d-layer-decomposer/SKILL.md) | [📊 Eval & Limits](EVALUATION.md#2.5d-layer-decomposer) |
 | 10 | **Video Breakdown Navigator** | `video-breakdown-navigator` | [SKILL.md](skills/en/04_creative_arts/video-breakdown-navigator/SKILL.md) | [📊 Eval & Limits](EVALUATION.md#video-breakdown-navigator) |
 | 11 | **Local Video Blueprint (Text → Image → Video)** | `lvb` | [SKILL.md](skills/en/04_creative_arts/lvb/SKILL.md) | [🎬 Standalone Repo](https://github.com/Lainholic/lvb) |
+| 12 | **Live Demo Cut (Narrated Web App Demo Videos)** | `live-demo-cut` | [SKILL.md](skills/en/04_creative_arts/live-demo-cut/SKILL.md) | [🎥 Standalone Repo](https://github.com/Lainholic/live-demo-cut) |
 
 ### Ecosystem and Related Resources
 
@@ -240,10 +244,10 @@ Additional catalogs and reference registries for expanding beyond this collectio
 # 한국어 카탈로그
 
 ### 🔬 프로덕션 실기 전수 검증 기록 (Vertex AI `gemini-3.8-flash`)
-53종 스킬 중 기본 45종을 Google Cloud Vertex AI **`gemini-3.8-flash`** 런타임(검증일: 2026-11-15)에서 1:1로 직접 구동하여 실측을 완료했습니다. *(신규 실전·도구 연계형 8종은 2026년 12월 추가)*
+57종 스킬 중 기본 45종을 Google Cloud Vertex AI **`gemini-3.8-flash`** 런타임(검증일: 2026-11-15)에서 1:1로 직접 구동하여 실측을 완료했습니다. *(신규 실전·도구 연계형 12종은 2026년 12월 추가, 실측 예정)*
 - **날것 그대로의 실전 산출물**: 임의 요약이나 메타 설명을 일절 배제하고, 모델이 프롬프트를 수행하여 직접 출력한 완성형 코드(순수 인라인 SVG, C# 유니티 스크립트, 마크다운 룰북, 스키마 등)를 100% 보존 탑재했습니다.
 - **솔직한 한계점 (Failure Modes)**: 실무 현장에서 실제로 부딪히는 구체적 기술 한계 3종을 가감 없이 기록했습니다.
-- **인터랙티브 웹 뷰어**: [**synapse-creative.com/skills**](https://synapse-creative.com/skills)에서 53종 전체 카탈로그, 목적별 스타터 팩, 원클릭 CLI 설치, 45종 실전 인풋 3종·원문 아웃풋·한계점을 클릭 한 번으로 확인하고 복사할 수 있습니다.
+- **인터랙티브 웹 뷰어**: [**synapse-creative.com/skills**](https://synapse-creative.com/skills)에서 57종 전체 카탈로그, 목적별 스타터 팩, 원클릭 CLI 설치, 45종 실전 인풋 3종·원문 아웃풋·한계점을 클릭 한 번으로 확인하고 복사할 수 있습니다.
 
 
 ### 사용 방법 (원클릭 CLI 또는 수동 복사)
@@ -252,7 +256,7 @@ Additional catalogs and reference registries for expanding beyond this collectio
 # 한국어 스킬 목록 확인 및 원클릭 설치 (skills.sh CLI)
 npx skills add https://github.com/Lainholic/ai-skill-navigator/tree/main/skills/ko --list
 npx skills add https://github.com/Lainholic/ai-skill-navigator/tree/main/skills/ko --skill decision-assumption-audit
-npx skills add https://github.com/Lainholic/ai-skill-navigator/tree/main/skills/ko --skill "*"   # 53종 전체 설치
+npx skills add https://github.com/Lainholic/ai-skill-navigator/tree/main/skills/ko --skill "*"   # 57종 전체 설치
 ```
 
 1. 위 CLI 명령으로 원하는 스킬을 바로 설치하거나, `skills/ko/<카테고리>/<스킬이름>/SKILL.md` 폴더를 에이전트 스킬 폴더(`.agents/skills/`, `.claude/skills/`, `.cursor/skills/`)에 복사합니다.
@@ -310,6 +314,7 @@ npx skills add https://github.com/Lainholic/ai-skill-navigator/tree/main/skills/
 | 8 | **컬러 팔레트 & 무드보드 생성기** | `theme-factory` | [SKILL.md](skills/ko/00_core_official/theme-factory/SKILL.md) | [📊 실측값 & 한계 보기](EVALUATION.md#theme-factory) |
 | 9 | **에이전트 임의결정 및 가정 감사기** | `decision-assumption-audit` | [SKILL.md](skills/ko/00_core_official/decision-assumption-audit/SKILL.md) | [📊 실측값 & 한계 보기](EVALUATION.md#decision-assumption-audit) |
 | 10 | **시니어 엔지니어 모드** | `senior-mode` | [SKILL.md](skills/ko/00_core_official/senior-mode/SKILL.md) | 실측 예정 |
+| 11 | **시냅스 하네스 (로컬 검사 + 적대적 교차 검토)** | `synapse-harness` | [SKILL.md](skills/ko/00_core_official/synapse-harness/SKILL.md) | [🛡️ 단독 저장소](https://github.com/Lainholic/synapse-harness) |
 
 #### 💡 `decision-assumption-audit` 안내
 Addy Osmani의 에세이 *"Critical thinking when agents do the work"*에서 영감을 받아 제작된 에이전트 의사결정 감사 프로토콜입니다:
@@ -351,6 +356,8 @@ Addy Osmani의 에세이 *"Critical thinking when agents do the work"*에서 영
 | 12 | **공용 MCU 빵판 어시스턴트** | `arduino-breadboard-skill` | [SKILL.md](skills/ko/02_utility/arduino-breadboard-skill/SKILL.md) | [🔌 단독 저장소](https://github.com/Lainholic/arduino-breadboard-skill) |
 | 13 | **프롬프트 캐시 히트·비용 점검기** | `prompt-cache-check` | [SKILL.md](skills/ko/02_utility/prompt-cache-check/SKILL.md) | [⚡ 단독 저장소](https://github.com/Lainholic/prompt-cache-check) |
 | 14 | **내 PC 사양별 로컬 AI 추천·설치** | `fit-uncensored-ai` | [SKILL.md](skills/ko/02_utility/fit-uncensored-ai/SKILL.md) | [🖥️ 단독 저장소](https://github.com/Lainholic/fit-uncensored-ai) |
+| 15 | **스트레치 퀘스트 (플로팅 스트레칭 휴식 타이머)** | `stretch-quest` | [SKILL.md](skills/ko/02_utility/stretch-quest/SKILL.md) | [🧘 단독 저장소](https://github.com/Lainholic/stretch-quest) |
+| 16 | **뮤즈 X킷 다국어판 (로그인 없는 X 리더)** | `muse-xkit-i18n` | [SKILL.md](skills/ko/02_utility/muse-xkit-i18n/SKILL.md) | [🐦 단독 저장소](https://github.com/Lainholic/muse-xkit-i18n) |
 
 ### 03. 게임 및 세계관 (Game Dev and Worldbuilding)
 > TRPG 룰, 수치 밸런스, 퀘스트 구조화 등 창작자의 기초 설계.
@@ -384,6 +391,7 @@ Addy Osmani의 에세이 *"Critical thinking when agents do the work"*에서 영
 | 9 | **2.5D 캐릭터 레이어 분해기** | `2.5d-layer-decomposer` | [SKILL.md](skills/ko/04_creative_arts/2.5d-layer-decomposer/SKILL.md) | [📊 실측값 & 한계 보기](EVALUATION.md#2.5d-layer-decomposer) |
 | 10 | **영상 분해 네비게이터** | `video-breakdown-navigator` | [SKILL.md](skills/ko/04_creative_arts/video-breakdown-navigator/SKILL.md) | [📊 실측값 & 한계 보기](EVALUATION.md#video-breakdown-navigator) |
 | 11 | **로컬 영상 파이프라인 (글→그림→영상)** | `lvb` | [SKILL.md](skills/ko/04_creative_arts/lvb/SKILL.md) | [🎬 단독 저장소](https://github.com/Lainholic/lvb) |
+| 12 | **라이브 데모 컷 (웹앱 시연 영상 자동 제작)** | `live-demo-cut` | [SKILL.md](skills/ko/04_creative_arts/live-demo-cut/SKILL.md) | [🎥 단독 저장소](https://github.com/Lainholic/live-demo-cut) |
 
 ---
 
@@ -411,6 +419,7 @@ Addy Osmani의 에세이 *"Critical thinking when agents do the work"*에서 영
   - [patch-gg/pixelfx](https://github.com/patch-gg/pixelfx) (Hugo Duprez / Sprite Fusion, MIT)
   - [shitagaki-lab/see-through](https://github.com/shitagaki-lab/see-through) (ACM SIGGRAPH 2026, Apache-2.0)
   - [JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video) (JuneYaooo, Apache-2.0; idea only for `video-breakdown-navigator`)
+  - [Jonnyhlkw/muse-xkit](https://github.com/Jonnyhlkw/muse-xkit) (Jonnyhlkw, MIT; original work forked by `muse-xkit-i18n`)
 
 ---
 
